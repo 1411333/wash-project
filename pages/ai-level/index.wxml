@@ -1,0 +1,38 @@
+<view class="page-ai-level">
+  <view class="card section">
+    <view class="title">选择 AI 等级</view>
+    <radio-group bindchange="onLevelChange">
+      <label class="option">
+        <radio value="easy" checked="{{aiLevel === 'easy'}}" /> 初级（简单随机）
+      </label>
+      <label class="option">
+        <radio value="medium" checked="{{aiLevel === 'medium'}}" /> 中级（策略 AI）
+      </label>
+      <label class="option">
+        <radio value="hard" checked="{{aiLevel === 'hard'}}" /> 高级（高手 AI）
+      </label>
+    </radio-group>
+  </view>
+
+  <view class="card section">
+    <view class="title">选择数字位数</view>
+    <view class="digits">
+      <button class="btn-primary digit-btn {{digitLength === 3 ? 'active' : ''}}" data-len="3" bindtap="onDigitTap">
+        3 位
+      </button>
+      <button class="btn-primary digit-btn {{digitLength === 4 ? 'active' : ''}}" data-len="4" bindtap="onDigitTap">
+        4 位
+      </button>
+      <button class="btn-primary digit-btn {{digitLength === 5 ? 'active' : ''}}" data-len="5" bindtap="onDigitTap">
+        5 位
+      </button>
+    </view>
+  </view>
+
+  <view class="footer">
+    <button class="btn-primary start-btn" bindtap="onNext" disabled="{{!canNext}}">
+      下一步：设置数字
+    </button>
+  </view>
+</view>
+

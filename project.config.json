@@ -1,0 +1,20 @@
+{
+  "miniprogramRoot": "./",
+  "compileType": "miniprogram",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "minified": true,
+    "postcss": true,
+    "showShadowRootInWxmlPanel": true
+  },
+  "appid": "touristappid",
+  "projectname": "today-dishwashing",
+  "condition": {
+    "miniprogram": {
+      "list": []
+    }
+  }
+}
+

@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+unpackage/
+**/dist/
+frontend/dist/
+backend/target/
+backend/build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & cache
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.npm
+.pnpm-store/
+
+# Env (keep .env.mp-weixin as it only has UNI_PLATFORM)
+.env
+.env.local
+.env.*.local
+
+# Java
+*.class
+*.jar
+*.war
+*.iml
+
+# Misc
+*.local
+.cache/

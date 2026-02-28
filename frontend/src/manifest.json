@@ -1,0 +1,15 @@
+{
+  "name": "今天你洗碗",
+  "appid": "__UNI__",
+  "description": "",
+  "versionName": "0.0.1",
+  "versionCode": "1",
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "minified": true
+    }
+  }
+}

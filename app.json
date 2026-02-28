@@ -1,0 +1,23 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/ai-level/index",
+    "pages/secret-setup/index",
+    "pages/ai-battle/index",
+    "pages/room-waiting/index",
+    "pages/friend-battle/index",
+    "pages/match-history/index",
+    "pages/statistics/index",
+    "pages/rules/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "今天你洗碗",
+    "navigationBarBackgroundColor": "#050816",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#050816",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
+

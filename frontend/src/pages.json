@@ -1,0 +1,19 @@
+{
+  "pages": [
+    { "path": "pages/home/index", "style": { "navigationBarTitleText": "今天你洗碗" } },
+    { "path": "pages/ai/level", "style": { "navigationBarTitleText": "挑战 AI" } },
+    { "path": "pages/secret/setup", "style": { "navigationBarTitleText": "设置数字" } },
+    { "path": "pages/ai/battle", "style": { "navigationBarTitleText": "AI 对战" } },
+    { "path": "pages/room/waiting", "style": { "navigationBarTitleText": "好友房间" } },
+    { "path": "pages/friend/battle", "style": { "navigationBarTitleText": "好友对战" } },
+    { "path": "pages/history/index", "style": { "navigationBarTitleText": "对战记录" } },
+    { "path": "pages/stats/index", "style": { "navigationBarTitleText": "胜率统计" } },
+    { "path": "pages/rules/index", "style": { "navigationBarTitleText": "规则说明" } }
+  ],
+  "globalStyle": {
+    "navigationBarBackgroundColor": "#050816",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#050816",
+    "backgroundTextStyle": "light"
+  }
+}

@@ -1,0 +1,32 @@
+<view class="page-home">
+  <view class="card user-card">
+    <view class="user-info">
+      <image class="avatar" src="{{userInfo.avatarUrl || '/assets/default-avatar.png'}}" mode="aspectFill" />
+      <view class="meta">
+        <view class="nick">{{userInfo.nickName || '未登录用户'}}</view>
+        <view class="text-subtle">
+          总场次 {{stats.totalMatches || 0}} ｜ 胜率 {{stats.winRate || 0}}%
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="actions">
+    <button class="btn-primary action-btn" bindtap="onGoAi">
+      挑战 AI
+    </button>
+    <button class="btn-primary action-btn" bindtap="onCreateRoom">
+      邀请好友
+    </button>
+    <button class="btn-primary action-btn" bindtap="onShowRules">
+      规则说明
+    </button>
+    <button class="btn-primary action-btn" bindtap="onGoHistory">
+      对战记录
+    </button>
+    <button class="btn-primary action-btn" bindtap="onGoStats">
+      胜率统计
+    </button>
+  </view>
+</view>
+

@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: today-dishwashing-backend
+
+logging:
+  level:
+    root: INFO
+    com.todaydishwashing.backend: DEBUG
+
